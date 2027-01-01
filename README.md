@@ -1,24 +1,15 @@
-<!-- ### Hi there 👋 -->
+Hey, I'm Yomi, a software and AI engineer in Oxford. Discovering new things every day.
 
-<!--
-**abayomi185/abayomi185** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Nix and homelab**
 
-Here are some ideas to get you started:
+- [nix-dotfiles](https://github.com/abayomi185/nix-dotfiles): Macs, NixOS boxes and my network config in one flake
+- [home-ops](https://github.com/abayomi185/home-ops): the k3s cluster at home, managed with Flux
+- [nix-dev-templates](https://github.com/abayomi185/nix-dev-templates): dev shells to start a project with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Apps and tools**
 
-```
-Discovering new things everyday.
-```
+- [astrysk-packages](https://github.com/abayomi185/astrysk-packages): mobile app for homelab services
+- [vscode-livegrep](https://github.com/abayomi185/vscode-livegrep): ripgrep in the VS Code command palette
+- [Video2Live](https://github.com/abayomi185/Video2Live): my very first app, turns videos into Live Photos
 
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abayomi185)](https://github.com/anuraghazra/github-readme-stats) -->
-
-[![Yomi's GitHub stats](https://github-readme-stats.vercel.app/api?username=abayomi185&count_private=true&show_icons=true&theme=dracula&rank_icon=github)](https://github.com/anuraghazra/github-readme-stats)
+More on [yomis.blog](https://yomis.blog) and [X](https://x.com/Yomi_185).
